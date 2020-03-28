@@ -10,5 +10,5 @@ For a stable build:
 1. in `vue.config.js`, change `demo/trunk` to `demo/stable`
 1. commit and push the changes
 1. create a github release with a tag equal to the version
-1. run `yarn run build` in the root folder, the build is in the `build folder`
+1. run `yarn run build` in the root folder, the build is in the `dist folder`
 1. commit and push the build to the gh-pages branch under `demo/stable` 
