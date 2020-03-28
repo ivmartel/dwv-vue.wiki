@@ -1,3 +1,5 @@
+Welcome to the dwv-vue wiki!
+
 For now the wiki is used to store unordered notes...
 
 ## Build
