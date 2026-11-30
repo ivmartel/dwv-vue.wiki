@@ -9,6 +9,7 @@ These are the steps needed to create a release.
 1. checkout `main`: `git checkout main`
 1. update: `git pull`
 1. update the version number to '#.#.#' in `package.json`
+1. build: yarn run build-lib
 1. commit: `git commit -a -m 'Release v#.#.#'`
 1. push: `git push origin main`
 
